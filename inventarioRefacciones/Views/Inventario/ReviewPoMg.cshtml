@@ -1,0 +1,37 @@
+﻿@model IEnumerable<inventarioRefacciones.Models.InventarioItem>
+@{
+    ViewData["Title"] = $"Revisión Manager - PO {ViewBag.Po}";
+}
+<h2>@ViewData["Title"]</h2>
+
+<form asp-action="MgPoDecision" method="post" class="mb-3">
+    @Html.AntiForgeryToken()
+    <input type="hidden" name="po" value="@ViewBag.Po" />
+    <div class="mb-2">
+        <label class="form-label">Comentarios (opcional)</label>
+        <textarea name="comments" class="form-control" rows="3"></textarea>
+    </div>
+    <div class="d-flex gap-2">
+        <button name="decision" value="APPROVE" class="btn btn-success">Aprobar PO completo</button>
+        <button name="decision" value="RETURN" class="btn btn-warning">Regresar a solicitante</button>
+        <button name="decision" value="REJECT" class="btn btn-danger">Rechazar PO</button>
+    </div>
+</form>
+
+<div class="table-responsive">
+    <table class="table table-sm table-hover">
+        <thead><tr><th>ID</th><th>Parte</th><th>Descripción</th><th>Existencia</th><th>Requester</th></tr></thead>
+        <tbody>
+            @foreach (var x in Model)
+            {
+                <tr>
+                    <td>@x.IdNo</td>
+                    <td>@x.ParteNo</td>
+                    <td>@x.Descripcion</td>
+                    <td>@x.Existencia</td>
+                    <td>@x.Requester</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

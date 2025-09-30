@@ -1,0 +1,43 @@
+﻿@model IEnumerable<inventarioRefacciones.Models.InventarioItem>
+@{
+    ViewData["Title"] = "Aprobación Refacciones";
+}
+<h2>@ViewData["Title"]</h2>
+
+@if (TempData["ok"] != null)
+{
+     <div class="alert alert-success">@TempData["ok"]</div>
+}
+
+@if (!Model.Any())
+{
+    <div class="text-muted">No hay pendientes.</div>
+}
+else
+{
+    <table class="table table-sm table-hover">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Parte</th>
+                <th>Descripción</th>
+                <th>PO</th>
+                <th>Registro</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var x in Model)
+            {
+                <tr>
+                    <td>@x.IdNo</td>
+                    <td>@x.ParteNo</td>
+                    <td>@x.Descripcion</td>
+                    <td>@x.Po</td>
+                    <td>@x.FechaRegistro?.ToString("yyyy-MM-dd HH:mm")</td>
+                    <td><a asp-action="ReviewSp" asp-route-id="@x.IdNo" class="btn btn-primary btn-sm">Revisar</a></td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

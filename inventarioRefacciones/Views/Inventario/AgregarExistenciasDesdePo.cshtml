@@ -1,0 +1,144 @@
+﻿@model inventarioRefacciones.Models.ViewModels.AddStockDesdePoVm
+@{
+    ViewData["Title"] = "Agregar existencias desde PO";
+}
+<h2 class="mb-3">@ViewData["Title"]</h2>
+
+@if (TempData["ok"] != null)
+{
+     <div class="alert alert-success">@TempData["ok"]</div>
+}
+@if (TempData["error"] != null)
+{
+     <div class="alert alert-danger">@TempData["error"]</div>
+}
+
+<div class="card card-body mb-3">
+    <form asp-action="AgregarExistenciasDesdePo" method="post" class="row g-2">
+        @Html.AntiForgeryToken()
+        <div class="col-sm-6 col-md-4">
+            <input class="form-control" asp-for="NumeroPo" placeholder="Número de PO" />
+            <span class="text-danger" asp-validation-for="NumeroPo"></span>
+        </div>
+        <div class="col-sm-6 col-md-3">
+            <button class="btn btn-primary w-100">Buscar</button>
+        </div>
+    </form>
+</div>
+
+@if (Model.Items != null && Model.Items.Any())
+{
+    <form asp-action="ConfirmarAgregarExistenciasDesdePo" method="post" class="table-compact">
+        @Html.AntiForgeryToken()
+        <input type="hidden" asp-for="NumeroPo" />
+
+        <div class="d-flex justify-content-between align-items-center mb-2">
+            <h5 class="mb-0">Ítems publicados encontrados</h5>
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="chkAll" />
+                <label class="form-check-label" for="chkAll">Seleccionar todos</label>
+            </div>
+        </div>
+
+        <div class="table-responsive">
+            <table class="table table-sm align-middle">
+                <thead>
+                    <tr>
+                        <th style="width:42px;"></th>
+                        <th>Parte</th>
+                        <th>Descripción</th>
+                        <th class="text-end">Existencia</th>
+                        <th class="text-end">Recibida</th>
+                        <th class="text-end">Ya ingresada</th>
+                        <th style="min-width:360px;">Entrada</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @for (int i = 0; i < Model.Items.Count; i++)
+                    {
+                        <input type="hidden" name="Items.Index" value="@i" />
+                        <tr>
+                            <td>
+                                <input class="form-check-input" asp-for="Items[@i].Selected" />
+                                <input type="hidden" asp-for="Items[@i].ItemId" />
+                                <input type="hidden" asp-for="Items[@i].ParteNo" />
+                                <input type="hidden" asp-for="Items[@i].Descripcion" />
+                            </td>
+                            <td class="text-break">@Model.Items[i].ParteNo</td>
+                            <td class="text-break">@Model.Items[i].Descripcion</td>
+                            <td class="text-end">@Model.Items[i].ExistenciaActual</td>
+                            <td class="text-end">@Model.Items[i].Recibida</td>
+                            <td class="text-end">@Model.Items[i].YaIngresada</td>
+                            <td>
+                                <div class="edit-grid">
+                                    <input class="form-control form-control-sm"
+                                           asp-for="Items[@i].Sugerida" type="number" step="1" min="0"
+                                           readonly placeholder="Sugerida" />
+                                    <input class="form-control form-control-sm"
+                                           asp-for="Items[@i].Cantidad" type="number" step="1" min="0"
+                                           placeholder="Cantidad a ingresar" />
+                                    <input class="form-control form-control-sm"
+                                           asp-for="Items[@i].Comentarios" placeholder="Comentarios (opcional)" />
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+
+        <div class="card card-body mt-3">
+            <div class="form-check">
+                <input class="form-check-input" asp-for="AutoCrearAlerta" />
+                <label class="form-check-label" asp-for="AutoCrearAlerta">
+                    Crear/actualizar alerta <strong>NEED_CREATE</strong> por ítems faltantes
+                </label>
+            </div>
+
+            @if (Model.Faltantes != null && Model.Faltantes.Any())
+            {
+                <div class="small mt-2">
+                    <strong>Faltantes detectados (@Model.Faltantes.Count):</strong>
+                    <ul class="mb-0">
+                        @foreach (var f in Model.Faltantes.Take(5))
+                        {
+                            <li>Línea @f.LineNum — @f.ParteNo — Rec:@f.CantRecibida Pend:@f.CantPendiente — @f.Descripcion</li>
+                        }
+                        @if (Model.Faltantes.Count > 5)
+                        {
+                            <li>... (@(Model.Faltantes.Count - 5) más)</li>
+                        }
+                    </ul>
+                </div>
+            }
+            else
+            {
+                <div class="small text-muted mt-2">No se detectaron faltantes para dar de alta.</div>
+            }
+        </div>
+
+        <div class="d-flex justify-content-between mt-3">
+            <a asp-action="AgregarExistenciasBuscar" class="btn btn-outline-secondary">Volver</a>
+            <button class="btn btn-success">Procesar seleccionados</button>
+        </div>
+    </form>
+}
+else if (!string.IsNullOrWhiteSpace(Model.NumeroPo))
+{
+    <div class="alert alert-info">No se encontraron ítems publicados que coincidan con la PO, pero podrían existir faltantes para alta.</div>
+}
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script>
+        document.getElementById('chkAll')?.addEventListener('click', function(){
+          document.querySelectorAll('input[type=checkbox][name$=".Selected"]').forEach(cb => cb.checked = this.checked);
+        });
+        // bloquear decimales/rueda
+        document.querySelectorAll('input[type=number]').forEach(el=>{
+          el.addEventListener('keydown', e => { if (e.key==='.' || e.key===',') e.preventDefault(); });
+          el.addEventListener('wheel', e => e.preventDefault());
+          el.addEventListener('keydown', e => { if (e.key==='ArrowUp'||e.key==='ArrowDown') e.preventDefault(); });
+        });
+    </script>
+}

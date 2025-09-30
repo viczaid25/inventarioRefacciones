@@ -1,0 +1,940 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\services\\pooracleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\services\\pooracleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\services\\ipooracleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\services\\ipooracleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\controllers\\inventariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\controllers\\inventariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\models\\viewmodels\\polineavm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\models\\viewmodels\\polineavm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\migrations\\20250926200816_updateintprov.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\migrations\\20250926200816_updateintprov.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\models\\poalerta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\models\\poalerta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\models\\inventariomovimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\models\\inventariomovimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\views\\inventario\\agregarexistenciasdesdepo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\views\\inventario\\agregarexistenciasdesdepo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\services\\isurtidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\services\\isurtidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\models\\viewmodels\\addexistenciasvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\models\\viewmodels\\addexistenciasvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\models\\viewmodels\\addstockdesdepovm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\models\\viewmodels\\addstockdesdepovm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\controllers\\surtidocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\controllers\\surtidocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\migrations\\20250926181030_quantitiestoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\migrations\\20250926181030_quantitiestoint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\services\\surtidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\services\\surtidoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\services\\inventariostockservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\services\\inventariostockservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\models\\inventarioitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\models\\inventarioitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\services\\iinventariostockservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\services\\iinventariostockservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\models\\viewmodels\\needstockvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\models\\viewmodels\\needstockvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\models\\surtido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\models\\surtido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\views\\inventario\\procesarneedcreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\views\\inventario\\procesarneedcreate.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Migrations\\20250926164129_AddModuloSurtir.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:inventarioRefacciones\\Migrations\\20250926164129_AddModuloSurtir.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\models\\viewmodels\\completaritemvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\models\\viewmodels\\completaritemvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\models\\viewmodels\\pogroupvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\models\\viewmodels\\pogroupvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\views\\inventario\\procesarneedstock.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\views\\inventario\\procesarneedstock.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\views\\inventario\\addexistencias.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\views\\inventario\\addexistencias.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\views\\inventario\\creardesdepo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\views\\inventario\\creardesdepo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\views\\inventario\\poalertasinbox.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\views\\inventario\\poalertasinbox.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\views\\surtido\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\views\\surtido\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\views\\inventario\\agregarexistenciasbuscar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\views\\inventario\\agregarexistenciasbuscar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\views\\inventario\\completarpo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\views\\inventario\\completarpo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\views\\inventario\\completarposelect.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\views\\inventario\\completarposelect.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\models\\viewmodels\\inventariolistvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\models\\viewmodels\\inventariolistvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\views\\inventario\\reviewposp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\views\\inventario\\reviewposp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\views\\inventario\\refaccionespoinbox.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\views\\inventario\\refaccionespoinbox.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\views\\inventario\\reviewpomg.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\views\\inventario\\reviewpomg.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\views\\inventario\\managerpoinbox.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\views\\inventario\\managerpoinbox.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\views\\inventario\\indexborrador.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\views\\inventario\\indexborrador.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\views\\inventario\\reviewsp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\views\\inventario\\reviewsp.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\views\\inventario\\refaccionesinbox.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\views\\inventario\\refaccionesinbox.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\views\\inventario\\reviewmg.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\views\\inventario\\reviewmg.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\views\\inventario\\managerinbox.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\views\\inventario\\managerinbox.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\views\\inventario\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\views\\inventario\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\models\\viewmodels\\createdesdepovm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\models\\viewmodels\\createdesdepovm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|c:\\users\\dm45207\\source\\repos\\inventariorefacciones\\inventariorefacciones\\inventariorefacciones.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E168236D-4B1B-48C4-B6EC-E4B522D28250}|inventarioRefacciones\\inventarioRefacciones.csproj|solutionrelative:inventariorefacciones\\inventariorefacciones.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20250926200816_updateintprov.cs",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Migrations\\20250926200816_updateintprov.cs",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Migrations\\20250926200816_updateintprov.cs",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Migrations\\20250926200816_updateintprov.cs",
+              "RelativeToolTip": "inventarioRefacciones\\Migrations\\20250926200816_updateintprov.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwCYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T20:08:16.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AddStockDesdePoVm.cs",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Models\\ViewModels\\AddStockDesdePoVm.cs",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Models\\ViewModels\\AddStockDesdePoVm.cs",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Models\\ViewModels\\AddStockDesdePoVm.cs",
+              "RelativeToolTip": "inventarioRefacciones\\Models\\ViewModels\\AddStockDesdePoVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T18:36:58.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InventarioController.cs",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Controllers\\InventarioController.cs",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Controllers\\InventarioController.cs",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Controllers\\InventarioController.cs",
+              "RelativeToolTip": "inventarioRefacciones\\Controllers\\InventarioController.cs",
+              "ViewState": "AgIAAKAEAAAAAAAAAAAAwMEEAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:46:21.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PoOracleService.cs",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Services\\PoOracleService.cs",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Services\\PoOracleService.cs",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Services\\PoOracleService.cs",
+              "RelativeToolTip": "inventarioRefacciones\\Services\\PoOracleService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAjwDAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T17:03:57.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "InventarioMovimiento.cs",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Models\\InventarioMovimiento.cs",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Models\\InventarioMovimiento.cs",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Models\\InventarioMovimiento.cs",
+              "RelativeToolTip": "inventarioRefacciones\\Models\\InventarioMovimiento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T15:35:37.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PoAlerta.cs",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Models\\PoAlerta.cs",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Models\\PoAlerta.cs",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Models\\PoAlerta.cs",
+              "RelativeToolTip": "inventarioRefacciones\\Models\\PoAlerta.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAEUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T16:55:10.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Surtido.cs",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Models\\Surtido.cs",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Models\\Surtido.cs",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Models\\Surtido.cs",
+              "RelativeToolTip": "inventarioRefacciones\\Models\\Surtido.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAYwDsAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T16:40:18.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "inventarioRefacciones\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAGYAAAAAAAAAAADwv34AAABpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T18:18:48.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PoLineaVm.cs",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Models\\ViewModels\\PoLineaVm.cs",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Models\\ViewModels\\PoLineaVm.cs",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Models\\ViewModels\\PoLineaVm.cs",
+              "RelativeToolTip": "inventarioRefacciones\\Models\\ViewModels\\PoLineaVm.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T17:07:02.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SurtidoController.cs",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Controllers\\SurtidoController.cs",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Controllers\\SurtidoController.cs",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Controllers\\SurtidoController.cs",
+              "RelativeToolTip": "inventarioRefacciones\\Controllers\\SurtidoController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAWwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T16:42:48.673Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddExistenciasVm.cs",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Models\\ViewModels\\AddExistenciasVm.cs",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Models\\ViewModels\\AddExistenciasVm.cs",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Models\\ViewModels\\AddExistenciasVm.cs",
+              "RelativeToolTip": "inventarioRefacciones\\Models\\ViewModels\\AddExistenciasVm.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA3wAsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T15:53:35.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IPoOracleService.cs",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Services\\IPoOracleService.cs",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Services\\IPoOracleService.cs",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Services\\IPoOracleService.cs",
+              "RelativeToolTip": "inventarioRefacciones\\Services\\IPoOracleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T17:03:35.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Program.cs",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Program.cs",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Program.cs",
+              "RelativeToolTip": "inventarioRefacciones\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:48:50.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ISurtidoService.cs",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Services\\ISurtidoService.cs",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Services\\ISurtidoService.cs",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Services\\ISurtidoService.cs",
+              "RelativeToolTip": "inventarioRefacciones\\Services\\ISurtidoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T16:41:53.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AgregarExistenciasDesdePo.cshtml",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\AgregarExistenciasDesdePo.cshtml",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Views\\Inventario\\AgregarExistenciasDesdePo.cshtml",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\AgregarExistenciasDesdePo.cshtml",
+              "RelativeToolTip": "inventarioRefacciones\\Views\\Inventario\\AgregarExistenciasDesdePo.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T18:38:48.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "inventarioRefacciones\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T18:11:36.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "inventarioRefacciones\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:46:42.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "InventarioStockService.cs",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Services\\InventarioStockService.cs",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Services\\InventarioStockService.cs",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Services\\InventarioStockService.cs",
+              "RelativeToolTip": "inventarioRefacciones\\Services\\InventarioStockService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwB8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T15:43:43.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ProcesarNeedCreate.cshtml",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\ProcesarNeedCreate.cshtml",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Views\\Inventario\\ProcesarNeedCreate.cshtml",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\ProcesarNeedCreate.cshtml",
+              "RelativeToolTip": "inventarioRefacciones\\Views\\Inventario\\ProcesarNeedCreate.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAuwDsAAACrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T17:19:43.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "InventarioItem.cs",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Models\\InventarioItem.cs",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Models\\InventarioItem.cs",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Models\\InventarioItem.cs",
+              "RelativeToolTip": "inventarioRefacciones\\Models\\InventarioItem.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAD4vyIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:46:54.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20250926181030_QuantitiesToInt.cs",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Migrations\\20250926181030_QuantitiesToInt.cs",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Migrations\\20250926181030_QuantitiesToInt.cs",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Migrations\\20250926181030_QuantitiesToInt.cs",
+              "RelativeToolTip": "inventarioRefacciones\\Migrations\\20250926181030_QuantitiesToInt.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAFwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T18:10:30.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "NeedStockVm.cs",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Models\\ViewModels\\NeedStockVm.cs",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Models\\ViewModels\\NeedStockVm.cs",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Models\\ViewModels\\NeedStockVm.cs",
+              "RelativeToolTip": "inventarioRefacciones\\Models\\ViewModels\\NeedStockVm.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T17:15:30.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IInventarioStockService.cs",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Services\\IInventarioStockService.cs",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Services\\IInventarioStockService.cs",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Services\\IInventarioStockService.cs",
+              "RelativeToolTip": "inventarioRefacciones\\Services\\IInventarioStockService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T15:43:22.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "SurtidoService.cs",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Services\\SurtidoService.cs",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Services\\SurtidoService.cs",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Services\\SurtidoService.cs",
+              "RelativeToolTip": "inventarioRefacciones\\Services\\SurtidoService.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAjwHQAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T16:42:12.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "jquery.validate.js",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+              "RelativeToolTip": "inventarioRefacciones\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+              "ViewState": "AgIAAPIFAAAAAAAAAAAAAPIFAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-09-26T17:47:45.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "additional-methods.min.js",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+              "RelativeToolTip": "inventarioRefacciones\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAMAAAA9JwAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-09-26T17:47:43.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "additional-methods.js",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+              "RelativeToolTip": "inventarioRefacciones\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+              "ViewState": "AgIAAFoDAAAAAAAAAAAAAFoDAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-09-26T17:47:40.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20250926164129_AddModuloSurtir.cs",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Migrations\\20250926164129_AddModuloSurtir.cs",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Migrations\\20250926164129_AddModuloSurtir.cs",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Migrations\\20250926164129_AddModuloSurtir.cs",
+              "RelativeToolTip": "inventarioRefacciones\\Migrations\\20250926164129_AddModuloSurtir.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAjwCYAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T16:41:29.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CompletarItemVm.cs",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Models\\ViewModels\\CompletarItemVm.cs",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Models\\ViewModels\\CompletarItemVm.cs",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Models\\ViewModels\\CompletarItemVm.cs",
+              "RelativeToolTip": "inventarioRefacciones\\Models\\ViewModels\\CompletarItemVm.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAqwBUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T19:59:18.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "PoGroupVm.cs",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Models\\ViewModels\\PoGroupVm.cs",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Models\\ViewModels\\PoGroupVm.cs",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Models\\ViewModels\\PoGroupVm.cs",
+              "RelativeToolTip": "inventarioRefacciones\\Models\\ViewModels\\PoGroupVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T19:58:57.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ProcesarNeedStock.cshtml",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\ProcesarNeedStock.cshtml",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Views\\Inventario\\ProcesarNeedStock.cshtml",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\ProcesarNeedStock.cshtml",
+              "RelativeToolTip": "inventarioRefacciones\\Views\\Inventario\\ProcesarNeedStock.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAqwCsAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T17:19:27.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AddExistencias.cshtml",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\AddExistencias.cshtml",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Views\\Inventario\\AddExistencias.cshtml",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\AddExistencias.cshtml",
+              "RelativeToolTip": "inventarioRefacciones\\Views\\Inventario\\AddExistencias.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAACKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T15:55:38.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CrearDesdePO.cshtml",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\CrearDesdePO.cshtml",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Views\\Inventario\\CrearDesdePO.cshtml",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\CrearDesdePO.cshtml",
+              "RelativeToolTip": "inventarioRefacciones\\Views\\Inventario\\CrearDesdePO.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEwAAADMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T17:08:52.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Surtido\\Editar.cshtml",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Views\\Surtido\\Editar.cshtml",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Surtido\\Editar.cshtml",
+              "RelativeToolTip": "inventarioRefacciones\\Views\\Surtido\\Editar.cshtml",
+              "ViewState": "AgIAAGoAAAAAAAAAAAAAAIsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T16:43:16.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "PoAlertasInbox.cshtml",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\PoAlertasInbox.cshtml",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Views\\Inventario\\PoAlertasInbox.cshtml",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\PoAlertasInbox.cshtml",
+              "RelativeToolTip": "inventarioRefacciones\\Views\\Inventario\\PoAlertasInbox.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAE0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T17:10:43.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "inventarioRefacciones.csproj",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\inventarioRefacciones.csproj",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\inventarioRefacciones.csproj",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\inventarioRefacciones.csproj",
+              "RelativeToolTip": "inventarioRefacciones\\inventarioRefacciones.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-18T16:57:56.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CompletarPo.cshtml",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\CompletarPo.cshtml",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Views\\Inventario\\CompletarPo.cshtml",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\CompletarPo.cshtml",
+              "RelativeToolTip": "inventarioRefacciones\\Views\\Inventario\\CompletarPo.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAqwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T20:02:47.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CompletarPoSelect.cshtml",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\CompletarPoSelect.cshtml",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Views\\Inventario\\CompletarPoSelect.cshtml",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\CompletarPoSelect.cshtml",
+              "RelativeToolTip": "inventarioRefacciones\\Views\\Inventario\\CompletarPoSelect.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T20:43:17.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AgregarExistenciasBuscar.cshtml",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\AgregarExistenciasBuscar.cshtml",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Views\\Inventario\\AgregarExistenciasBuscar.cshtml",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\AgregarExistenciasBuscar.cshtml",
+              "RelativeToolTip": "inventarioRefacciones\\Views\\Inventario\\AgregarExistenciasBuscar.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-26T15:55:18.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ManagerInbox.cshtml",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\ManagerInbox.cshtml",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Views\\Inventario\\ManagerInbox.cshtml",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\ManagerInbox.cshtml",
+              "RelativeToolTip": "inventarioRefacciones\\Views\\Inventario\\ManagerInbox.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T17:58:17.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "InventarioListVm.cs",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Models\\ViewModels\\InventarioListVm.cs",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Models\\ViewModels\\InventarioListVm.cs",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Models\\ViewModels\\InventarioListVm.cs",
+              "RelativeToolTip": "inventarioRefacciones\\Models\\ViewModels\\InventarioListVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:47:15.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ReviewMg.cshtml",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\ReviewMg.cshtml",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Views\\Inventario\\ReviewMg.cshtml",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\ReviewMg.cshtml",
+              "RelativeToolTip": "inventarioRefacciones\\Views\\Inventario\\ReviewMg.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T17:58:36.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "inventarioRefacciones\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAALQBAAAAAAAAAAAkwAACAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-18T18:22:09.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ManagerPoInbox.cshtml",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\ManagerPoInbox.cshtml",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Views\\Inventario\\ManagerPoInbox.cshtml",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\ManagerPoInbox.cshtml",
+              "RelativeToolTip": "inventarioRefacciones\\Views\\Inventario\\ManagerPoInbox.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T20:01:34.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ReviewPoMg.cshtml",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\ReviewPoMg.cshtml",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Views\\Inventario\\ReviewPoMg.cshtml",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\ReviewPoMg.cshtml",
+              "RelativeToolTip": "inventarioRefacciones\\Views\\Inventario\\ReviewPoMg.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T20:01:54.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "RefaccionesPoInbox.cshtml",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\RefaccionesPoInbox.cshtml",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Views\\Inventario\\RefaccionesPoInbox.cshtml",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\RefaccionesPoInbox.cshtml",
+              "RelativeToolTip": "inventarioRefacciones\\Views\\Inventario\\RefaccionesPoInbox.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T20:02:11.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ReviewPoSp.cshtml",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\ReviewPoSp.cshtml",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Views\\Inventario\\ReviewPoSp.cshtml",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\ReviewPoSp.cshtml",
+              "RelativeToolTip": "inventarioRefacciones\\Views\\Inventario\\ReviewPoSp.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T20:02:32.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "IndexBorrador.cshtml",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\IndexBorrador.cshtml",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Views\\Inventario\\IndexBorrador.cshtml",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\IndexBorrador.cshtml",
+              "RelativeToolTip": "inventarioRefacciones\\Views\\Inventario\\IndexBorrador.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T18:04:57.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "inventarioRefacciones\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T18:10:44.169Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "RefaccionesInbox.cshtml",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\RefaccionesInbox.cshtml",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Views\\Inventario\\RefaccionesInbox.cshtml",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\RefaccionesInbox.cshtml",
+              "RelativeToolTip": "inventarioRefacciones\\Views\\Inventario\\RefaccionesInbox.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T17:59:04.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ReviewSp.cshtml",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\ReviewSp.cshtml",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Views\\Inventario\\ReviewSp.cshtml",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\ReviewSp.cshtml",
+              "RelativeToolTip": "inventarioRefacciones\\Views\\Inventario\\ReviewSp.cshtml",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T17:59:21.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "CreateDesdePoVm.cs",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Models\\ViewModels\\CreateDesdePoVm.cs",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Models\\ViewModels\\CreateDesdePoVm.cs",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Models\\ViewModels\\CreateDesdePoVm.cs",
+              "RelativeToolTip": "inventarioRefacciones\\Models\\ViewModels\\CreateDesdePoVm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T17:07:18.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\appsettings.json",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\appsettings.json",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\appsettings.json",
+              "RelativeToolTip": "inventarioRefacciones\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-18T16:48:08.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\Index.cshtml",
+              "RelativeDocumentMoniker": "inventarioRefacciones\\Views\\Inventario\\Index.cshtml",
+              "ToolTip": "C:\\Users\\dm45207\\source\\repos\\inventarioRefacciones\\inventarioRefacciones\\Views\\Inventario\\Index.cshtml",
+              "RelativeToolTip": "inventarioRefacciones\\Views\\Inventario\\Index.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T17:12:29.853Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

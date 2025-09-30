@@ -1,0 +1,104 @@
+﻿@model IEnumerable<inventarioRefacciones.Models.PoAlerta>
+@{
+    ViewData["Title"] = "Alertas por PO";
+}
+<h2 class="mb-3">@ViewData["Title"]</h2>
+@if (TempData["ok"] != null)
+{
+     <div class="alert alert-success">@TempData["ok"]</div>
+}
+@if (TempData["error"] != null)
+{
+     <div class="alert alert-danger">@TempData["error"]</div>
+}
+
+<div class="mb-2">
+    <a class="btn btn-outline-secondary btn-sm @(ViewBag.Estado=="OPEN"?"active":"")" asp-action="PoAlertasInbox" asp-route-estado="OPEN">Abiertas</a>
+    <a class="btn btn-outline-secondary btn-sm @(ViewBag.Estado=="RESOLVED"?"active":"")" asp-action="PoAlertasInbox" asp-route-estado="RESOLVED">Resueltas</a>
+</div>
+
+@if (!Model.Any())
+{
+    <div class="text-muted">No hay alertas.</div>
+}
+else
+{
+    <div class="table-responsive">
+        <table class="table table-sm table-hover align-middle">
+            <thead>
+                <tr><th>ID</th><th>PO</th><th>Tipo</th><th>Fecha</th><th>Usuario</th><th>Detalles</th><th></th></tr>
+            </thead>
+            <tbody>
+                @foreach (var a in Model)
+                {
+                    <tr>
+                        <td>@a.IdAlerta</td>
+                        <td>@a.Po</td>
+                        <td>
+                            @if (a.Tipo == "NEED_STOCK")
+                            {
+                                <span class="badge bg-info">Necesita stock</span>
+                            }
+                            else if (a.Tipo == "NEED_CREATE")
+                            {
+                                <span class="badge bg-warning text-dark">Necesita alta</span>
+                            }
+                            else
+                            {
+                                @a.Tipo
+                            }
+                        </td>
+                        <td>@a.Fecha.ToString("yyyy-MM-dd HH:mm")</td>
+                        <td>@a.Usuario</td>
+                        <td>@a.Detalles.Count</td>
+                        <td class="text-end">
+                            @if (a.Tipo == "NEED_STOCK")
+                            {
+                                <a class="btn btn-outline-info btn-sm me-1"
+                                   asp-action="ProcesarNeedStock" asp-route-id="@a.IdAlerta">
+                                    Cargar existencias
+                                </a>
+                            }
+                            else if (a.Tipo == "NEED_CREATE")
+                            {
+                                <a class="btn btn-outline-warning btn-sm me-1"
+                                   asp-action="ProcesarNeedCreate" asp-route-id="@a.IdAlerta">
+                                    Dar de alta faltantes
+                                </a>
+                            }
+
+                            <form asp-action="PoAlertaResolver" method="post" class="d-inline">
+                                @Html.AntiForgeryToken()
+                                <input type="hidden" name="id" value="@a.IdAlerta" />
+                                <button class="btn btn-outline-success btn-sm" @(a.Estado == "RESOLVED" ? "disabled" : "")>
+                                    Marcar resuelta
+                                </button>
+                            </form>
+                        </td>
+                        <td class="text-end">
+                            <form asp-action="PoAlertaResolver" method="post" class="d-inline">
+                                @Html.AntiForgeryToken()
+                                <input type="hidden" name="id" value="@a.IdAlerta" />
+                                <button class="btn btn-outline-success btn-sm" @(a.Estado == "RESOLVED" ? "disabled" : "")>Marcar resuelta</button>
+                            </form>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td colspan="7">
+                            <div class="small text-muted">
+                                @foreach (var d in a.Detalles.Take(5))
+                                {
+                                    <div>Ln @d.LineNum — @d.ParteNo — Rec:@d.CantRecibida Pend:@d.CantPendiente — @d.Descripcion</div>
+                                }
+                                @if (a.Detalles.Count > 5)
+                                {
+                                    <div>... (@(a.Detalles.Count - 5) más)</div>
+                                }
+                            </div>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}

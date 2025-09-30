@@ -1,0 +1,139 @@
+﻿@model inventarioRefacciones.Models.Surtido
+@using inventarioRefacciones.Models
+@{
+    ViewData["Title"] = $"Surtir (Carrito) - #{Model.IdSurtido}";
+    var lista = (IEnumerable<InventarioItem>)ViewBag.Items ?? Enumerable.Empty<InventarioItem>();
+}
+<h2 class="mb-3">@ViewData["Title"]</h2>
+
+@if (TempData["ok"] != null)
+{
+     <div class="alert alert-success">@TempData["ok"]</div>
+}
+@if (TempData["error"] != null)
+{
+     <div class="alert alert-danger">@TempData["error"]</div>
+}
+
+<div class="row g-3">
+    <!-- Buscador de items publicados -->
+    <div class="col-lg-6">
+        <div class="card card-body">
+            <form method="get" class="mb-2">
+                <input type="hidden" name="id" value="@Model.IdSurtido" />
+                <div class="input-group">
+                    <input type="text" name="q" value="@((string)ViewBag.Q ?? "")" class="form-control" placeholder="Buscar por Parte, Descripción o PO">
+                    <button class="btn btn-primary">Buscar</button>
+                </div>
+            </form>
+
+            @if (!lista.Any())
+            {
+                <div class="text-muted">No hay resultados.</div>
+            }
+            else
+            {
+                <div class="table-responsive">
+                    <table class="table table-sm align-middle">
+                        <thead>
+                            <tr><th>Parte</th><th>Descripción</th><th class="text-end">Existencia</th><th style="width:220px;">Añadir</th></tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var it in lista)
+                            {
+                                <tr>
+                                    <td class="text-break">@it.ParteNo</td>
+                                    <td class="text-break">@it.Descripcion</td>
+                                    <td class="text-end">@it.Existencia</td>
+                                    <td>
+                                        <form asp-action="AgregarLinea" method="post" class="d-flex gap-2">
+                                            @Html.AntiForgeryToken()
+                                            <input type="hidden" name="id" value="@Model.IdSurtido" />
+                                            <input type="hidden" name="itemId" value="@it.IdNo" />
+                                            <input type="number" step="0.01" min="0.01" name="cantidad" class="form-control form-control-sm" placeholder="Cant." aria-label="Cantidad a surtir" />
+                                            <button class="btn btn-success btn-sm">Agregar</button>
+                                        </form>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            }
+        </div>
+    </div>
+
+    <!-- Carrito -->
+    <div class="col-lg-6">
+        <div class="card card-body">
+            <div class="d-flex justify-content-between align-items-center">
+                <h5 class="mb-0">Carrito</h5>
+                <span class="badge bg-secondary">@Model.Status</span>
+            </div>
+            @if (!Model.Detalles.Any())
+            {
+                <div class="text-muted mt-2">No hay líneas en el carrito.</div>
+            }
+            else
+            {
+                <div class="table-responsive mt-2">
+                    <table class="table table-sm align-middle">
+                        <thead>
+                            <tr>
+                                <th>Parte</th>
+                                <th>Descripción</th>
+                                <th class="text-end" style="width:140px;">Cantidad</th>
+                                <th style="width:120px;"></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var d in Model.Detalles)
+                            {
+                                <tr>
+                                    <td class="text-break">@d.Item?.ParteNo</td>
+                                    <td class="text-break">@d.Item?.Descripcion</td>
+                                    <td>
+                                        <form asp-action="ActualizarLinea" method="post" class="d-flex gap-2 justify-content-end">
+                                            @Html.AntiForgeryToken()
+                                            <input type="hidden" name="id" value="@Model.IdSurtido" />
+                                            <input type="hidden" name="detId" value="@d.IdDet" />
+                                            <input type="number" step="0.01" min="0" name="cantidad" value="@d.Cantidad" class="form-control form-control-sm text-end" />
+                                            <button class="btn btn-outline-primary btn-sm" title="Actualizar">OK</button>
+                                        </form>
+                                    </td>
+                                    <td class="text-end">
+                                        <form asp-action="EliminarLinea" method="post">
+                                            @Html.AntiForgeryToken()
+                                            <input type="hidden" name="id" value="@Model.IdSurtido" />
+                                            <input type="hidden" name="detId" value="@d.IdDet" />
+                                            <button class="btn btn-outline-danger btn-sm">Quitar</button>
+                                        </form>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+
+                <form asp-action="Finalizar" method="post" class="mt-2">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" name="id" value="@Model.IdSurtido" />
+                    <input class="form-control form-control-sm mb-2" name="comentarios" placeholder="Comentarios (opcional)" />
+                    <div class="d-flex justify-content-end">
+                        <button class="btn btn-success">Finalizar y descontar inventario</button>
+                    </div>
+                </form>
+            }
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        // Quitar spinners y bloquear rueda/↑↓ en numéricos
+        document.querySelectorAll('input[type=number]').forEach(el=>{
+          el.addEventListener('wheel', e => e.preventDefault());
+          el.addEventListener('keydown', e => { if (e.key==='ArrowUp'||e.key==='ArrowDown') e.preventDefault(); });
+        });
+    </script>
+}

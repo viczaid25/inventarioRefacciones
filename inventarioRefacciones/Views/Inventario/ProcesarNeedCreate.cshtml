@@ -1,0 +1,100 @@
+﻿@model inventarioRefacciones.Models.ViewModels.CreateDesdePoVm
+@{
+    ViewData["Title"] = $"Dar de alta faltantes - PO {Model.NumeroPo}";
+}
+<h2 class="mb-3">@ViewData["Title"]</h2>
+
+@if (Model.Lineas == null || Model.Lineas.Count == 0)
+{
+    <div class="alert alert-info">No hay faltantes para dar de alta.</div>
+}
+else
+{
+    <form asp-action="GuardarNeedCreate" method="post" class="table-compact po-create-compact">
+        @Html.AntiForgeryToken()
+        <input type="hidden" asp-for="NumeroPo" />
+        <div asp-validation-summary="All" class="text-danger mb-2"></div>
+
+        <div class="table-responsive">
+            <table class="table table-sm align-middle">
+                <thead>
+                    <tr>
+                        <th style="width:42px;"><input type="checkbox" id="chkAll" /></th>
+                        <th style="width:80px;">Línea</th>
+                        <th>EBS</th>
+                        <th style="min-width:560px;">Datos para inventario</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @for (int i = 0; i < Model.Lineas.Count; i++)
+                    {
+                        <input type="hidden" name="Lineas.Index" value="@i" />
+                        <tr>
+                            <td>
+                                <input class="form-check-input" asp-for="Lineas[@i].Seleccionado" />
+                            </td>
+                            <td>@Model.Lineas[i].Line_Num</td>
+                            <td>
+                                <div class="small">
+                                    <div class="fw-semibold text-break">@Model.Lineas[i].Item_Description</div>
+                                    <div class="text-muted">
+                                        Ord: @Model.Lineas[i].Cantidad_Ordenada |
+                                        Rec: @Model.Lineas[i].Cantidad_Recibida |
+                                        Pend: @Model.Lineas[i].Cantidad_Pendiente |
+                                        Estatus: @Model.Lineas[i].Estatus
+                                    </div>
+                                </div>
+                                <input type="hidden" asp-for="Lineas[@i].Num_Oc" />
+                                <input type="hidden" asp-for="Lineas[@i].Line_Num" />
+                                <input type="hidden" asp-for="Lineas[@i].Item_Description" />
+                                <input type="hidden" asp-for="Lineas[@i].Cantidad_Ordenada" />
+                                <input type="hidden" asp-for="Lineas[@i].Cantidad_Recibida" />
+                                <input type="hidden" asp-for="Lineas[@i].Cantidad_Pendiente" />
+                                <input type="hidden" asp-for="Lineas[@i].Estatus" />
+                            </td>
+                            <td>
+                                <div class="edit-grid">
+                                    <input class="form-control form-control-sm" asp-for="Lineas[@i].ParteNo" placeholder="Parte No" />
+                                    <input class="form-control form-control-sm" asp-for="Lineas[@i].Descripcion" placeholder="Descripción" />
+                                    <input class="form-control form-control-sm" asp-for="Lineas[@i].Ubicacion" placeholder="Ubicación" />
+                                    <input class="form-control form-control-sm" asp-for="Lineas[@i].Existencia" type="number" step="0.01" placeholder="Existencia (recibida)" readonly />
+                                    <input class="form-control form-control-sm" asp-for="Lineas[@i].EstatusInventario" placeholder="Estatus Inv." />
+                                    <input class="form-control form-control-sm" asp-for="Lineas[@i].Proveedor" placeholder="Proveedor" />
+                                    <input class="form-control form-control-sm" asp-for="Lineas[@i].PrecioU" type="number" step="0.0001" placeholder="Precio U" />
+                                    <input class="form-control form-control-sm" asp-for="Lineas[@i].MonedaTxt" placeholder="TMoneda" />
+                                    <input class="form-control form-control-sm" asp-for="Lineas[@i].Moneda" type="number" placeholder="Moneda" />
+                                    <input class="form-control form-control-sm" asp-for="Lineas[@i].Estacion" placeholder="Estación" />
+                                    <input class="form-control form-control-sm" asp-for="Lineas[@i].Requester" placeholder="Requester" />
+                                    <input class="form-control form-control-sm" asp-for="Lineas[@i].Turno" placeholder="Turno" />
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+
+        <div class="d-flex justify-content-between mt-2">
+            <a class="btn btn-outline-secondary" asp-action="PoAlertasInbox">Volver</a>
+            <div class="d-flex gap-2">
+                <button type="button" id="toggleDense" class="btn btn-outline-primary d-none d-sm-inline">Modo compacto</button>
+                <button type="submit" class="btn btn-success">Crear seleccionados</button>
+            </div>
+        </div>
+    </form>
+}
+
+@section Scripts {
+    <script>
+        document.getElementById('chkAll')?.addEventListener('click', function(){
+          document.querySelectorAll('input[type=checkbox][name$=".Seleccionado"]').forEach(cb => cb.checked = this.checked);
+        });
+        document.getElementById('toggleDense')?.addEventListener('click', function(){
+          document.querySelector('.po-create-compact')?.classList.toggle('dense');
+        });
+        document.querySelectorAll('.po-create-compact input[type=number]').forEach(el=>{
+          el.addEventListener('wheel', e => e.preventDefault());
+          el.addEventListener('keydown', e => { if (e.key==='ArrowUp'||e.key==='ArrowDown') e.preventDefault(); });
+        });
+    </script>
+}

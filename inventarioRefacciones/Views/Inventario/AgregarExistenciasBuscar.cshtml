@@ -1,0 +1,45 @@
+﻿@model IEnumerable<inventarioRefacciones.Models.InventarioItem>
+@{
+    ViewData["Title"] = "Agregar existencias - Buscar publicado";
+}
+<h2 class="mb-3">@ViewData["Title"]</h2>
+
+@if (TempData["ok"] != null)
+{
+     <div class="alert alert-success">@TempData["ok"]</div>
+}
+
+<form method="get" class="mb-3">
+    <div class="input-group">
+        <input type="text" name="q" value="@((string)ViewBag.Q ?? "")" class="form-control" placeholder="Buscar por Parte, Descripción o PO">
+        <button class="btn btn-primary">Buscar</button>
+    </div>
+</form>
+
+@if (!Model.Any())
+{
+    <div class="text-muted">No hay resultados (o no hay ítems publicados).</div>
+}
+else
+{
+    <div class="table-responsive">
+        <table class="table table-sm table-hover align-middle">
+            <thead>
+                <tr><th>ID</th><th>Parte</th><th>Descripción</th><th class="text-end">Existencia</th><th>PO</th><th></th></tr>
+            </thead>
+            <tbody>
+                @foreach (var x in Model)
+                {
+                    <tr>
+                        <td>@x.IdNo</td>
+                        <td class="text-break">@x.ParteNo</td>
+                        <td class="text-break">@x.Descripcion</td>
+                        <td class="text-end">@x.Existencia</td>
+                        <td>@x.Po</td>
+                        <td><a asp-action="AddExistencias" asp-route-id="@x.IdNo" class="btn btn-success btn-sm">Agregar</a></td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}

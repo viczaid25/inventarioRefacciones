@@ -1,0 +1,33 @@
+﻿@model inventarioRefacciones.Models.InventarioItem
+@{
+    ViewData["Title"] = "Revisión Manager";
+}
+<h2>@ViewData["Title"]</h2>
+
+<div class="card card-body">
+    <dl class="row">
+        <dt class="col-sm-3">Parte</dt>
+        <dd class="col-sm-9">@Model.ParteNo</dd>
+        <dt class="col-sm-3">Descripción</dt>
+        <dd class="col-sm-9">@Model.Descripcion</dd>
+        <dt class="col-sm-3">PO</dt>
+        <dd class="col-sm-9">@Model.Po</dd>
+        <dt class="col-sm-3">Existencia</dt>
+        <dd class="col-sm-9">@Model.Existencia</dd>
+        <dt class="col-sm-3">Solicitante</dt>
+        <dd class="col-sm-9">@Model.Requester</dd>
+    </dl>
+</div>
+
+<form asp-action="MgDecision" method="post" class="mt-3">
+    <input type="hidden" name="id" value="@Model.IdNo" />
+    <div class="mb-2">
+        <label class="form-label">Comentarios</label>
+        <textarea name="comments" class="form-control" rows="3"></textarea>
+    </div>
+    <div class="d-flex gap-2">
+        <button name="decision" value="APPROVE" class="btn btn-success">Aprobar</button>
+        <button name="decision" value="RETURN" class="btn btn-warning">Regresar</button>
+        <button name="decision" value="REJECT" class="btn btn-danger">Rechazar</button>
+    </div>
+</form>

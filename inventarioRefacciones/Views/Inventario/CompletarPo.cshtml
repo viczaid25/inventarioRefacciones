@@ -1,0 +1,85 @@
+﻿@model inventarioRefacciones.Models.ViewModels.CompletarPoVm
+@{
+    ViewData["Title"] = $"Completar datos - PO {Model.Po}";
+}
+<h2 class="mb-3">@ViewData["Title"]</h2>
+
+@if (TempData["ok"] != null)
+{
+     <div class="alert alert-success">@TempData["ok"]</div>
+}
+
+<form asp-action="CompletarPo" method="post" class="table-compact">
+    @Html.AntiForgeryToken()
+    <input type="hidden" asp-for="Po" />
+    <div asp-validation-summary="All" class="text-danger mb-2"></div>
+
+    <div class="table-responsive">
+        <table class="table table-sm align-middle">
+            <thead>
+                <tr>
+                    <th style="width:42px;"><input type="checkbox" id="chkAll" /></th>
+                    <th style="width:80px;">ID</th>
+                    <th style="width:160px;">Parte</th>
+                    <th class="d-none d-md-table-cell">Descripción</th>
+                    <th style="min-width:520px;">Datos a completar</th>
+                </tr>
+            </thead>
+            <tbody>
+                @for (int i = 0; i < Model.Items.Count; i++)
+                {
+                    <input type="hidden" name="Items.Index" value="@i" />
+                    <tr>
+                        <td>
+                            <input class="form-check-input" asp-for="Items[@i].Selected" />
+                            <input type="hidden" asp-for="Items[@i].IdNo" />
+                        </td>
+                        <td>@Model.Items[i].IdNo</td>
+                        <td class="text-break">@Model.Items[i].ParteNo</td>
+                        <td class="d-none d-md-table-cell truncate" title="@Model.Items[i].Descripcion">
+                            @Model.Items[i].Descripcion
+                        </td>
+
+                        <!-- Rejilla de edición: se adapta por breakpoints -->
+                        <td>
+                            <div class="edit-grid">
+                                <input class="form-control form-control-sm" asp-for="Items[@i].Ubicacion" placeholder="Ubicación" />
+                                <input class="form-control form-control-sm" asp-for="Items[@i].Max" placeholder="Max" type="number" step="0.01" />
+                                <input class="form-control form-control-sm" asp-for="Items[@i].Min" placeholder="Min" type="number" step="0.01" />
+                                <input class="form-control form-control-sm" asp-for="Items[@i].Poc" placeholder="POC" type="number" step="0.01" />
+                                <input class="form-control form-control-sm" asp-for="Items[@i].Marca" placeholder="Marca" />
+                                <input class="form-control form-control-sm" asp-for="Items[@i].ClasificacionAbc" placeholder="Clasif. ABC" />
+                                <input class="form-control form-control-sm" asp-for="Items[@i].Proveedor" placeholder="Proveedor" />
+                                <input class="form-control form-control-sm" asp-for="Items[@i].PrecioU" placeholder="Precio U" type="number" step="0.0001" />
+                                <input class="form-control form-control-sm" asp-for="Items[@i].TMoneda" placeholder="TMoneda" />
+                                <input class="form-control form-control-sm" asp-for="Items[@i].Moneda" placeholder="Moneda" type="number" />
+                            </div>
+                        </td>
+
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    <div class="d-flex justify-content-between mt-2">
+        <a class="btn btn-outline-secondary" asp-action="CompletarPoSelect">Volver</a>
+        <div class="d-flex gap-2">
+            <button type="button" id="toggleDense" class="btn btn-outline-primary d-none d-sm-inline">Modo compacto</button>
+            <button class="btn btn-primary">Guardar cambios (seleccionados)</button>
+        </div>
+    </div>
+</form>
+
+@section Scripts {
+    <script>
+        document.getElementById('chkAll')?.addEventListener('click', function(){
+          document.querySelectorAll('input[type=checkbox][name$=".Selected"]').forEach(cb => cb.checked = this.checked);
+        });
+
+        // Toggle densidad de la rejilla (cambia número de columnas)
+        document.getElementById('toggleDense')?.addEventListener('click', function(){
+          document.querySelector('.table-compact')?.classList.toggle('dense');
+        });
+    </script>
+}

@@ -1,0 +1,52 @@
+﻿@model IEnumerable<inventarioRefacciones.Models.InventarioItem>
+@{
+    ViewData["Title"] = "Inventario - Últimos registros";
+}
+
+<h2 class="mb-3">@ViewData["Title"]</h2>
+
+@if (TempData["ok"] != null)
+{
+    <div class="alert alert-success">@TempData["ok"]</div>
+}
+
+<p>
+    <a asp-action="CrearDesdePO" class="btn btn-primary">Crear desde PO</a>
+</p>
+
+@if (Model == null || !Model.Any())
+{
+    <div class="text-muted">No hay registros aún.</div>
+}
+else
+{
+    <div class="table-responsive">
+        <table class="table table-sm table-hover align-middle">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Parte No</th>
+                    <th>Descripción</th>
+                    <th>Ubicación</th>
+                    <th class="text-end">Existencia</th>
+                    <th>PO</th>
+                    <th>Fecha Registro (UTC)</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var x in Model)
+                {
+                    <tr>
+                        <td>@x.IdNo</td>
+                        <td>@x.ParteNo</td>
+                        <td>@x.Descripcion</td>
+                        <td>@x.Ubicacion</td>
+                        <td class="text-end">@x.Existencia</td>
+                        <td>@x.Po</td>
+                        <td>@x.FechaRegistro?.ToString("yyyy-MM-dd HH:mm")</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}

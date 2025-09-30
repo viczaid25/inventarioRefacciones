@@ -1,0 +1,38 @@
+﻿@model IEnumerable<inventarioRefacciones.Models.ViewModels.PoGroupVm>
+@{
+    ViewData["Title"] = "Completar datos por PO";
+}
+<h2>@ViewData["Title"]</h2>
+
+@if (TempData["ok"] != null)
+{
+     <div class="alert alert-info">@TempData["ok"]</div>
+}
+
+@if (!Model.Any())
+{
+    <div class="text-muted">No hay POs con ítems aprobados por Refacciones.</div>
+}
+else
+{
+    <div class="table-responsive">
+        <table class="table table-sm table-hover align-middle">
+            <thead>
+                <tr><th>PO</th><th>Total ítems aprobados SP</th><th>Última actualización</th><th></th></tr>
+            </thead>
+            <tbody>
+                @foreach (var g in Model)
+                {
+                    <tr>
+                        <td>@g.Po</td>
+                        <td>@g.Total</td>
+                        <td>@g.UltimaActualizacion?.ToString("yyyy-MM-dd HH:mm")</td>
+                        <td>
+                            <a class="btn btn-primary btn-sm" asp-action="CompletarPo" asp-route-po="@g.Po">Completar</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}

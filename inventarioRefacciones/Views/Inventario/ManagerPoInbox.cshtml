@@ -1,0 +1,31 @@
+﻿@model IEnumerable<inventarioRefacciones.Models.ViewModels.PoGroupVm>
+@{
+    ViewData["Title"] = "Aprobación por PO - Manager";
+}
+<h2>@ViewData["Title"]</h2>
+@if (TempData["ok"] != null)
+{
+     <div class="alert alert-success">@TempData["ok"]</div>
+}
+@if (!Model.Any())
+{
+     <div class="text-muted">No hay POs pendientes.</div>
+}
+else
+{
+    <table class="table table-sm table-hover align-middle">
+        <thead><tr><th>PO</th><th>Pendientes</th><th>Total líneas</th><th>Última actualización</th><th></th></tr></thead>
+        <tbody>
+            @foreach (var g in Model)
+            {
+                <tr>
+                    <td>@g.Po</td>
+                    <td>@g.PendMg</td>
+                    <td>@g.Total</td>
+                    <td>@g.UltimaActualizacion?.ToString("yyyy-MM-dd HH:mm")</td>
+                    <td><a class="btn btn-primary btn-sm" asp-action="ReviewPoMg" asp-route-po="@g.Po">Revisar</a></td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

@@ -1,0 +1,47 @@
+﻿@model inventarioRefacciones.Models.ViewModels.AddExistenciasVm
+@{
+    ViewData["Title"] = "Agregar existencias";
+}
+<h2 class="mb-3">@ViewData["Title"]</h2>
+
+<div class="card card-body mb-3">
+    <div class="row">
+        <div class="col-md-6">
+            <div><strong>ID:</strong> @Model.IdNo</div>
+            <div><strong>Parte:</strong> @Model.ParteNo</div>
+        </div>
+        <div class="col-md-6">
+            <div class="text-break"><strong>Descripción:</strong> @Model.Descripcion</div>
+            <div><strong>Existencia actual:</strong> @Model.ExistenciaActual</div>
+        </div>
+    </div>
+</div>
+
+<form asp-action="AddExistencias" method="post" class="table-compact">
+    @Html.AntiForgeryToken()
+    <input type="hidden" asp-for="IdNo" />
+    <input type="hidden" asp-for="ParteNo" />
+    <div asp-validation-summary="All" class="text-danger mb-2"></div>
+
+    <div class="edit-grid">
+        <input class="form-control form-control-sm" asp-for="Cantidad" type="number" step="1" min="1" inputmode="numeric" pattern="[0-9]*" placeholder="Cantidad a ingresar" aria-label="Cantidad a ingresar" />
+        <input class="form-control form-control-sm" asp-for="Referencia" placeholder="Referencia (opcional)" aria-label="Referencia" />
+        <input class="form-control form-control-sm" asp-for="Comentarios" placeholder="Comentarios (opcional)" aria-label="Comentarios" />
+    </div>
+
+    <div class="d-flex justify-content-between mt-3">
+        <a asp-action="AgregarExistenciasBuscar" class="btn btn-outline-secondary">Volver</a>
+        <button class="btn btn-success">Guardar entrada</button>
+    </div>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script>
+        // Sin spinners y sin wheel/↑↓ en números
+        document.querySelectorAll('input[type=number]').forEach(el=>{
+          el.addEventListener('wheel', e => e.preventDefault());
+          el.addEventListener('keydown', e => { if (e.key==='ArrowUp'||e.key==='ArrowDown') e.preventDefault(); });
+        });
+    </script>
+}

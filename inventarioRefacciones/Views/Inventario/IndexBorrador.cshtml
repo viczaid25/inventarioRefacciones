@@ -1,0 +1,51 @@
+﻿@model IEnumerable<inventarioRefacciones.Models.InventarioItem>
+@{
+    ViewData["Title"] = "Mis borradores devueltos";
+}
+<h2>@ViewData["Title"]</h2>
+
+@if (TempData["ok"] != null)
+{
+     <div class="alert alert-success">@TempData["ok"]</div>
+}
+
+@if (!Model.Any())
+{
+    <div class="text-muted">No tienes items devueltos.</div>
+}
+else
+{
+    <table class="table table-sm table-hover align-middle">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Parte</th>
+                <th>Descripción</th>
+                <th>Estado</th>
+                <th>Última actualización</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var x in Model)
+            {
+                <tr>
+                    <td>@x.IdNo</td>
+                    <td>@x.ParteNo</td>
+                    <td>@x.Descripcion</td>
+                    <td>@x.StatusReview</td>
+                    <td>@x.LastUpdate?.ToString("yyyy-MM-dd HH:mm")</td>
+                    <td class="d-flex gap-2">
+                        @* Enlace a tu acción de edición si ya la tienes *@
+                        <a asp-action="Edit" asp-route-id="@x.IdNo" class="btn btn-outline-primary btn-sm">Editar</a>
+
+                        <form asp-action="Resubmit" method="post">
+                            <input type="hidden" name="id" value="@x.IdNo" />
+                            <button class="btn btn-success btn-sm">Reenviar</button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

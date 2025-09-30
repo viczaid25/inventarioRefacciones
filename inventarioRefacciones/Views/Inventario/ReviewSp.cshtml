@@ -1,0 +1,47 @@
+﻿@model inventarioRefacciones.Models.InventarioItem
+@{
+    ViewData["Title"] = "Revisión Refacciones";
+}
+<h2>@ViewData["Title"]</h2>
+
+<form asp-action="SpDecision" method="post">
+    <input type="hidden" name="id" value="@Model.IdNo" />
+
+    <div class="row">
+        <div class="col-md-6">
+            <div class="card card-body mb-3">
+                <h5>Datos del Item</h5>
+                <div class="mb-2"><label>Parte</label><input class="form-control" asp-for="ParteNo" disabled /></div>
+                <div class="mb-2"><label>Descripción</label><input class="form-control" asp-for="Descripcion" disabled /></div>
+                <div class="mb-2"><label>PO</label><input class="form-control" asp-for="Po" disabled /></div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card card-body mb-3">
+                <h5>Completar / Ajustar</h5>
+                <div class="mb-2"><label>Ubicación</label><input class="form-control" asp-for="Ubicacion" /></div>
+                <div class="mb-2"><label>Max</label><input class="form-control" asp-for="Max" /></div>
+                <div class="mb-2"><label>Min</label><input class="form-control" asp-for="Min" /></div>
+                <div class="mb-2"><label>POC</label><input class="form-control" asp-for="Poc" /></div>
+                <div class="mb-2"><label>Marca</label><input class="form-control" asp-for="Marca" /></div>
+                <div class="mb-2"><label>Clasificación ABC</label><input class="form-control" asp-for="ClasificacionAbc" /></div>
+                <div class="mb-2"><label>Proveedor</label><input class="form-control" asp-for="Proveedor" /></div>
+                <div class="mb-2"><label>Precio Unitario</label><input class="form-control" asp-for="PrecioU" /></div>
+                <div class="mb-2"><label>Moneda (texto)</label><input class="form-control" asp-for="TMoneda" /></div>
+                <div class="mb-2"><label>Moneda (código)</label><input class="form-control" asp-for="Moneda" /></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mb-2">
+        <label class="form-label">Comentarios Refacciones</label>
+        <textarea name="comments" class="form-control" rows="3"></textarea>
+    </div>
+
+    <div class="d-flex gap-2">
+        <button name="decision" value="APPROVE" class="btn btn-success">Aprobar</button>
+        <button name="decision" value="RETURN" class="btn btn-warning">Regresar</button>
+        <button name="decision" value="REJECT" class="btn btn-danger">Rechazar</button>
+    </div>
+</form>
