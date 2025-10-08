@@ -1,0 +1,87 @@
+﻿@model inventarioRefacciones.Models.ViewModels.PoBannerVm
+
+@{
+    var po = Model?.Po ?? "";
+    var ctl = Model?.Ctl;
+}
+
+@if (!string.IsNullOrWhiteSpace(po))
+{
+    <div class="mb-3">
+        <div class="alert @((ctl?.AddStockDone == true) ? "alert-success" : "alert-info") border">
+            <div class="d-flex justify-content-between align-items-start">
+                <div>
+                    <div class="fw-bold h5 mb-1">
+                        Estado de PO <span class="badge bg-dark">@po</span>
+                    </div>
+
+                    @if (ctl == null)
+                    {
+                        <div>Esta PO aún no tiene registro de control. Debes <strong>Agregar existencias desde PO</strong> primero.</div>
+                    }
+                    else
+                    {
+                        <ul class="mb-2">
+                            <li>
+                                Existencias:
+                                @if (ctl.AddStockDone)
+                                {
+                                    <span class="badge bg-success">CARGADAS</span>
+                                    <small class="text-muted ms-1">
+                                        por @ctl.AddStockUser el @ctl.AddStockDate?.ToLocalTime().ToString("yyyy-MM-dd HH:mm")
+                                    </small>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-warning text-dark">PENDIENTE</span>
+                                }
+                            </li>
+
+                            <li>
+                                Crear desde PO (faltantes):
+                                @if (ctl.CreateUsed)
+                                {
+                                    <span class="badge bg-success">USADO</span>
+                                    <small class="text-muted ms-1">
+                                        por @ctl.CreateUser el @ctl.CreateDate?.ToLocalTime().ToString("yyyy-MM-dd HH:mm")
+                                    </small>
+                                }
+                                else if (ctl.CreateAllowed && !ctl.CreateUsed)
+                                {
+                                    <span class="badge bg-primary">HABILITADO</span>
+                                    <span class="ms-1">Faltantes detectados: <strong>@ctl.MissingCount</strong></span>
+                                }
+                                else
+                                {
+                                    <span class="badge bg-secondary">NO HABILITADO</span>
+                                }
+                            </li>
+                        </ul>
+
+                        @if (ctl.AddStockDone)
+                        {
+                            <div class="small text-muted">
+                                * Esta PO <strong>ya no puede</strong> volver a usarse en <em>Agregar existencias desde PO</em>.
+                            </div>
+                        }
+                    }
+                </div>
+
+                <div class="text-end">
+                    @if (ctl?.AddStockDone != true)
+                    {
+                        <span class="badge bg-warning text-dark">Paso 1 pendiente</span>
+                    }
+                    else if (ctl?.CreateAllowed == true && ctl?.CreateUsed != true)
+                    {
+                        <span class="badge bg-primary">Paso 2 disponible</span>
+                    }
+                    else if (ctl?.CreateUsed == true)
+                    {
+                        <span class="badge bg-success">Flujo completado</span>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+}

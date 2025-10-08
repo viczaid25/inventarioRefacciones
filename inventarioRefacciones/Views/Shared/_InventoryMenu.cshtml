@@ -1,0 +1,139 @@
+﻿@using Microsoft.AspNetCore.Http
+@inject IHttpContextAccessor HttpCtx
+@{
+    var ctrl = (ViewContext.RouteData.Values["controller"]?.ToString() ?? "").ToLower();
+    var act = (ViewContext.RouteData.Values["action"]?.ToString() ?? "").ToLower();
+    Func<string, string?, string> active = (c, a) => (ctrl == c.ToLower() && (string.IsNullOrEmpty(a) || act == a.ToLower())) ? "active" : "";
+}
+<!-- Inventory menu (daisyui / tailwind + heroicons) -->
+<ul class="menu menu-compact w-full" role="menu" aria-label="Menú inventario">
+
+    <!-- Inventario -->
+    <li class="@(active("inventario", "index"))" role="none">
+        <a asp-controller="Inventario" asp-action="Index" role="menuitem" class="flex items-center gap-3 px-3 py-2 rounded-md">
+            <!-- Heroicon: building/warehouse -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9.75L12 4l9 5.75V21a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1V9.75z" />
+            </svg>
+            <span class="sidebar-label">Inventario</span>
+        </a>
+    </li>
+
+    <!-- Sección -->
+    <li class="menu-title sidebar-label"><span class="text-xs text-muted">Captura</span></li>
+
+    <li class="@(active("inventario", "creardesdepo"))" role="none">
+        <a asp-controller="Inventario" asp-action="CrearDesdePO" role="menuitem" class="flex items-center gap-3 px-3 py-2 rounded-md">
+            <!-- Heroicon: document-import / file-plus -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 16v-8a2 2 0 012-2h5l2 2h6a2 2 0 012 2v4" />
+            </svg>
+            <span class="sidebar-label">Crear desde PO</span>
+        </a>
+    <li role="none">
+        <a asp-controller="Inventario" asp-action="AgregarExistenciasDesdePo" role="menuitem" class="flex items-center gap-3 px-3 py-2 rounded-md">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 16v-8a2 2 0 012-2h5l2 2h6a2 2 0 012 2v4" />
+            </svg>
+            <span class="sidebar-label">Existencias desde PO</span>
+        </a>
+    </li>
+    </li>
+
+    <!-- Aprobaciones -->
+    <li class="menu-title sidebar-label"><span class="text-xs text-muted">Aprobaciones</span></li>
+
+    <li class="@(active("inventario", "managerinbox"))" role="none">
+        <a asp-controller="Inventario" asp-action="ManagerInbox" role="menuitem" class="flex items-center gap-3 px-3 py-2 rounded-md">
+            <!-- Heroicon: user-check -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12a4 4 0 110-8 4 4 0 010 8zM6 14v2a2 2 0 002 2h4" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11l2 2 4-4" />
+            </svg>
+            <span class="sidebar-label">Aprobación Manager</span>
+        </a>
+    </li>
+
+    <li class="@(active("inventario", "refaccionesinbox"))" role="none">
+        <a asp-controller="Inventario" asp-action="RefaccionesInbox" role="menuitem" class="flex items-center gap-3 px-3 py-2 rounded-md">
+            <!-- Heroicon: wrench / tool -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.7 6.3l3 3M12 20l6-6M10 10l-6 6" />
+            </svg>
+            <span class="sidebar-label">Aprobación Refacciones</span>
+        </a>
+    </li>
+
+    <li class="@(active("inventario", "indexborrador"))" role="none">
+        <a asp-controller="Inventario" asp-action="IndexBorrador" role="menuitem" class="flex items-center gap-3 px-3 py-2 rounded-md">
+            <!-- Heroicon: clipboard-list -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-6h6v6H9zM4 21h16a2 2 0 002-2V7a2 2 0 00-2-2H4a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+            <span class="sidebar-label">Items devueltos</span>
+        </a>
+    </li>
+
+    <!-- Sub-Section Aprobación PO -->
+    <li class="menu-title sidebar-label"><span class="text-xs text-muted">Aprobación PO</span></li>
+
+    <li role="none">
+        <a asp-controller="Inventario" asp-action="ManagerPoInbox" role="menuitem" class="flex items-center gap-3 px-3 py-2 rounded-md">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-6h6v6H9zM4 21h16a2 2 0 002-2V7a2 2 0 00-2-2H4a2 2 0 00-2 2v12a2 2 0 002 2z" />
+            </svg>
+            <span class="sidebar-label">Manager</span>
+        </a>
+    </li>
+
+    <li role="none">
+        <a asp-controller="Inventario" asp-action="RefaccionesPoInbox" role="menuitem" class="flex items-center gap-3 px-3 py-2 rounded-md">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v8m4-4H8" />
+            </svg>
+            <span class="sidebar-label">Refacciones</span>
+        </a>
+    </li>
+
+    <li role="none">
+        <a asp-controller="Inventario" asp-action="CompletarPo" asp-route-po="PO12345" role="menuitem" class="flex items-center gap-3 px-3 py-2 rounded-md">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+            </svg>
+            <span class="sidebar-label">Completar PO</span>
+        </a>
+    </li>
+
+    <!-- Section Existencias -->
+    <li class="menu-title sidebar-label"><span class="text-xs text-muted">Existencias</span></li>
+
+    <li role="none">
+        <a asp-controller="Inventario" asp-action="AgregarExistenciasBuscar" role="menuitem" class="flex items-center gap-3 px-3 py-2 rounded-md">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4" />
+            </svg>
+            <span class="sidebar-label">Agregar existencias</span>
+        </a>
+    </li>
+
+    <li role="none">
+        <a asp-controller="Surtido" asp-action="Nuevo" role="menuitem" class="flex items-center gap-3 px-3 py-2 rounded-md">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h18v18H3V3z" />
+            </svg>
+            <span class="sidebar-label">Surtir (carrito)</span>
+        </a>
+    </li>
+
+    <li role="none">
+        <a asp-controller="Inventario" asp-action="PoAlertasInbox" role="menuitem" class="flex items-center gap-3 px-3 py-2 rounded-md">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6 6 0 10-12 0v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" />
+            </svg>
+            <span class="sidebar-label">Alertas PO</span>
+        </a>
+    </li>
+
+    
+
+</ul>
